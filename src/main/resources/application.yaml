@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: springai-tools-ollama
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen3.5-64k:latest
+          temperature: 0.7
